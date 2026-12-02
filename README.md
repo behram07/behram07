@@ -1,64 +1,55 @@
 <div align="center">
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGMxajJ3eXlsb3MxZDJmZ2twN29mc3NvOTQ4eXdnOTBvb3doNjNtcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1iNIkQBAwEkUuTpikf/giphy.gif" width="100"/>
   <h1>Hi, I'm Behram Erol 👋</h1>
-  <h3>Computer Science Student | Aspiring AI Engineer | Freelance Developer</h3>
+  <h3>Applied Computer Science Student | Cloud & Backend Development | Machine Learning</h3>
 </div>
 
 ---
+# Behram Erol
 
-## 👨‍💻 About Me
+**Applied Computer Science student (B.Sc.) at Hochschule Kaiserslautern** · Software, Cloud & Data · AI
 
-I'm currently studying **Applied Computer Science** at HS Kaiserslautern, where I focus on practical software development and real-world problem solving.
+📍 Kaiserslautern, Germany
+---
 
-Alongside my studies, I work on freelance projects — primarily developing **web** and **mobile applications**. I'm passionate about building user-centric solutions and making technology more accessible and intelligent.
+## About
 
-My long-term goal is to specialize in **Artificial Intelligence**, with a strong focus on:
-- Machine Learning (ML)
-- Computer Vision (CV)
-- Data Science & Automation
+I study Applied Computer Science with a focus on cloud-native software engineering, data analysis and AI. Alongside my studies I build web and mobile apps in small teams and occasionally as freelance work. I like practical problems and shipping things that work.
+
+Long-term, I want to build intelligent systems: a solid cloud and backend foundation combined with machine learning, with a particular interest in software for autonomous systems such as robots.
 
 ---
 
-## 🛠️ Tech Stack
+## Projects
 
-**Languages & Frameworks**
-- Java, Kotlin, Python, PHP
-- HTML5, CSS3, TailwindCSS
-- Firebase, MySQL
+**CrisisTrace – Cassini Hackathon 2026**
+Agentic-AI concept for planning safe relief routes after disasters, based on Copernicus data and OpenStreetMap (scenario: Ahr valley flood 2021). My role: UI/UX for crisis teams (source, freshness and confidence per planning step, human approve/reject) and a working demo agent.
 
-**Tools & Platforms**
-- Git & GitHub
-- VS Code, Jupyter Notebook
-- Docker (learning), Google Cloud, AWS (exploring)
+**Yolluk – Road trip planner for Europe ↔ Türkiye (in development)**
+Native iOS (Swift) and Android (Kotlin) app for drivers planning long trips between Europe and Türkiye. Route planning with Mapbox, trip cost estimates (fuel, tolls and vignettes per country, comparison with flying), weather information via OpenWeather, and a topic-restricted AI assistant (Gemini, called through Firebase Cloud Functions). Backend on Firebase (Firestore, Cloud Functions). I build the whole app end to end: UI, data, backend and AI integration.
 
-**AI & Data Tools (Learning & Using)**
-- Pandas, NumPy (actively using)
-- Exploring: TensorFlow, PyTorch
-- Next: OpenCV
+**Machine Health & Anomaly Detection Platform (university project, Cloud Native Software Engineering, in progress)**
+Cloud-native system that replays real pump sensor data (SKAB dataset) as a live stream, detects anomalies with threshold and trend rules, and automatically creates maintenance records. Three Spring Boot services communicating via Google Cloud Pub/Sub, PostgreSQL storage, live charts in Grafana, REST API for maintenance records. Same container images run locally (Docker Compose) and on Google Cloud (Cloud Run, Cloud SQL), with CI/CD via GitHub Actions.
+
+**Visual Data Analysis & Data Mining (university project, in progress)**
+Analysis of the UCI Online Shoppers Purchasing Intention dataset (12,330 website sessions) in R, with the goal of predicting whether a session ends in a purchase. Exploratory data analysis is done, including the strong class imbalance (about 15% of sessions end in a purchase). Next steps: feature selection and predictive models.
 
 ---
 
-## 📌 Current Projects
+## Tech Stack
 
-**Web Dashboard**  
-Admin panel for managing users and contracts efficiently. Features user tracking, editing, and analytics.
-
-**Discount App (Kotlin + Firebase)**  
-Mobile app that delivers customized coupons. Includes birthday-based notifications and real-time updates.
-
----
-
-## 📚 Currently Learning
-
-- Advanced ML & Deep Learning techniques  
-- Computer Vision with Python & OpenCV  
-- Cloud-based AI deployments (AWS, GCP)  
-- Containerization with Docker & Kubernetes  
-- Robotics foundations (interest)
+| | |
+|---|---|
+| **Languages** | Python, Java, Kotlin, Swift, C++, F#, R, SQL |
+| **Web** | HTML5, CSS3, PHP |
+| **Backend** | Spring Boot, JDBC, REST APIs, Firebase (Firestore, Cloud Functions), Google Cloud Pub/Sub |
+| **Databases** | MySQL, PostgreSQL, Oracle SQL |
+| **Tools & Cloud** | Git/GitHub, GitHub Actions, Docker, Google Cloud (Cloud Run), Grafana |
+| **Learning** | Kubernetes, AWS, PyTorch, OpenCV |
 
 ---
 
-## 🌐 Connect with Me
+## 🌐 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/behramerol/)
 [![X (Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Behram_erl)
