@@ -5,11 +5,9 @@
 </div>
 
 ---
-# Behram Erol
-
-**Applied Computer Science student (B.Sc.) at Hochschule Kaiserslautern** · Software, Cloud & Data · AI
 
 📍 Kaiserslautern, Germany
+
 ---
 
 ## About
@@ -31,6 +29,9 @@ Native iOS (Swift) and Android (Kotlin) app for drivers planning long trips betw
 **Machine Health & Anomaly Detection Platform (university project, Cloud Native Software Engineering, in progress)**
 Cloud-native system that replays real pump sensor data (SKAB dataset) as a live stream, detects anomalies with threshold and trend rules, and automatically creates maintenance records. Three Spring Boot services communicating via Google Cloud Pub/Sub, PostgreSQL storage, live charts in Grafana, REST API for maintenance records. Same container images run locally (Docker Compose) and on Google Cloud (Cloud Run, Cloud SQL), with CI/CD via GitHub Actions.
 
+**[Audio Deepfake Detection](https://github.com/behram07/audio-deepfake-detection) (university coursework, 2026)**
+Practical part of a coursework paper on deepfakes in IT security. Distinguishes authentic from synthetic speech with classical machine learning on the ASVspoof 2019 LA dataset (600 recordings). Feature extraction with librosa (MFCCs, spectral and pitch features), statistical analysis (Mann-Whitney U), and a comparison of Logistic Regression, SVM and Random Forest with 5-fold stratified cross-validation. The SVM reached 92.7% cross-validation accuracy and 95% on a held-out test set of 120 recordings. Limitations (small subset, no speaker-independent split) are documented in the repo.
+
 **Visual Data Analysis & Data Mining (university project, in progress)**
 Analysis of the UCI Online Shoppers Purchasing Intention dataset (12,330 website sessions) in R, with the goal of predicting whether a session ends in a purchase. Exploratory data analysis is done, including the strong class imbalance (about 15% of sessions end in a purchase). Next steps: feature selection and predictive models.
 
@@ -44,6 +45,7 @@ Analysis of the UCI Online Shoppers Purchasing Intention dataset (12,330 website
 | **Web** | HTML5, CSS3, PHP |
 | **Backend** | Spring Boot, JDBC, REST APIs, Firebase (Firestore, Cloud Functions), Google Cloud Pub/Sub |
 | **Databases** | MySQL, PostgreSQL, Oracle SQL |
+| **Data Science & ML** | scikit-learn, Pandas, NumPy, SciPy, librosa |
 | **Tools & Cloud** | Git/GitHub, GitHub Actions, Docker, Google Cloud (Cloud Run), Grafana |
 | **Learning** | Kubernetes, AWS, PyTorch, OpenCV |
 
