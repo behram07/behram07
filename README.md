@@ -32,8 +32,8 @@ Cloud-native system that replays real pump sensor data (SKAB dataset) as a live 
 **[Audio Deepfake Detection](https://github.com/behram07/audio-deepfake-detection) (university coursework, 2026)**
 Practical part of a coursework paper on deepfakes in IT security. Distinguishes authentic from synthetic speech with classical machine learning on the ASVspoof 2019 LA dataset (600 recordings). Feature extraction with librosa (MFCCs, spectral and pitch features), statistical analysis (Mann-Whitney U), and a comparison of Logistic Regression, SVM and Random Forest with 5-fold stratified cross-validation. The SVM reached 92.7% cross-validation accuracy and 95% on a held-out test set of 120 recordings. Limitations (small subset, no speaker-independent split) are documented in the repo.
 
-**Visual Data Analysis & Data Mining (university project, in progress)**
-Analysis of the UCI Online Shoppers Purchasing Intention dataset (12,330 website sessions) in R, with the goal of predicting whether a session ends in a purchase. Exploratory data analysis is done, including the strong class imbalance (about 15% of sessions end in a purchase). Next steps: feature selection and predictive models.
+**Visual Data Analysis & Data Mining (university project)**
+Analysis and purchase prediction on the UCI Online Shoppers Purchasing Intention dataset (12,330 website sessions, about 16% purchases) in R. Exploratory analysis with hypothesis tests, then logistic regression, decision tree, kNN and Random Forest compared with 5-fold cross-validation (Random Forest: test AUC of about 0.93). Handles the class imbalance with AUC and a cross-validated cutoff. Feature selection (Random Forest importance, RFE, forward selection) and explainability with permutation importance, PDP/ICE and SHAP. The notebooks also point out that PageValues may leak information about the purchase.
 
 ---
 
